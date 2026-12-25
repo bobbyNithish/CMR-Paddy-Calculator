@@ -1,15 +1,16 @@
 * { box-sizing: border-box; }
-body { margin: 0; background: #f3f5f7; }
+body { margin: 0; background: #faf7f4; }
 .topbar { border-bottom: 1px solid #e1e6eb; }
-.brand { height: 62px; display: flex; align-items: center; gap: 11px; padding: 0 20px; border-bottom: 1px solid #e7ebef; color: #183a59; }
-.brand-mark { width: 34px; height: 34px; display: grid; place-items: center; border: 2px solid #183a59; border-radius: 4px; font-weight: 800; font-size: 12px; }
+.brand { height: 132px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; padding: 8px 14px; border-bottom: 1px solid #f0e4e4; color: #a8172b; }
+.brand-logo { display: block; width: 194px; height: 104px; object-fit: contain; }
+.brand-caption { font-size: 9px !important; font-weight: 700 !important; letter-spacing: .11em !important; }
 .crumb { color: #adb6bf; padding: 0 7px; }
 .nav-item { min-height: 43px !important; margin: 3px 0; border-radius: 5px !important; color: #536170 !important; }
 .nav-item .MuiListItemIcon-root { min-width: 36px; color: inherit; }
 .nav-item .MuiSvgIcon-root { font-size: 19px; }
 .nav-item .MuiListItemText-primary { font-size: 13px; font-weight: 550; }
-.nav-item.active { background: #eaf0f5 !important; color: #183a59 !important; }
-.nav-item.active:before { content: ''; position: absolute; width: 3px; height: 25px; left: 0; background: #b77b25; border-radius: 0 3px 3px 0; }
+.nav-item.active { background: #fff0f1 !important; color: #a8172b !important; }
+.nav-item.active:before { content: ''; position: absolute; width: 3px; height: 25px; left: 0; background: #e6a72f; border-radius: 0 3px 3px 0; }
 .page { padding: 22px 26px 36px; max-width: 1720px; margin: 0; }
 .page-head { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 20px; }
 .section-label { font-size: 11px; color: #74808b; letter-spacing: .08em; font-weight: 700; margin-bottom: 12px; }
@@ -25,12 +26,12 @@ body { margin: 0; background: #f3f5f7; }
 .summary-row { display: flex; justify-content: space-between; align-items: center; gap: 10px; padding: 6px 0; }
 .payable-box { background: #eef3f7; border: 1px solid #dce5ed; padding: 12px 13px; border-radius: 5px; }
 .payable-box > .MuiTypography-caption, .value-box > .MuiTypography-caption { font-size: 9px; letter-spacing: .08em; font-weight: 750; }
-.payable-box h6 { font-size: 22px; color: #183a59; }
-.value-box { margin-top: 13px; border-radius: 5px; padding: 14px; background: #183a59; color: #fff; }
+.payable-box h6 { font-size: 22px; color: #a8172b; }
+.value-box { margin-top: 13px; border-radius: 5px; padding: 14px; background: #c51f36; color: #fff; }
 .value-box h5 { font-size: 22px; margin: 2px 0; font-weight: 700; }
 .detail-list { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
 .slip { color: #1d2a36; padding: 16px; }
-.slip-brand { text-align: center; border-bottom: 2px solid #183a59; padding-bottom: 11px; color: #183a59; }
+.slip-brand { text-align: center; border-bottom: 2px solid #c51f36; padding-bottom: 11px; color: #a8172b; }
 .slip-brand .MuiTypography-caption { letter-spacing: .15em; }
 .slip-ref { display: flex; justify-content: space-between; padding: 12px 0; font-size: 13px; }
 .slip-meta { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; padding: 10px 0; border-top: 1px solid #dfe5ea; border-bottom: 1px solid #dfe5ea; }
